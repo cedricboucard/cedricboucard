@@ -17,9 +17,9 @@ Support utilisateurs N1/N2 sur des logiciels métier : diagnostic, qualification
 
 `Salesforce` `GLPI` `Jira` `Prise en main à distance`
 
-**Formation Technicien support — Simplon.co Grand Ouest** · septembre à décembre 2023
+**Formation Support informatique, systèmes et réseaux — Simplon.co Grand Ouest** · septembre à décembre 2023
 
-Formation complète au métier, en préparation à l'embauche (POEI) chez Berger-Levrault. Embauché en décembre 2023.
+Préparation à l'embauche (POEI) chez Berger-Levrault : Linux, Windows, Windows Server, modèle OSI, TCP/IP, GLPI. Embauché en décembre 2023.
 
 **Diplôme** — BTS SNIR (Systèmes Numériques, option Informatique et Réseaux)
 
@@ -59,7 +59,7 @@ Un script pour réinstaller mes programmes sur Ubuntu/Debian, Fedora, Arch ou op
 |---|---|
 | Support et méthodes | Diagnostic N1/N2, ITIL, gestion d'utilisateurs, documentation |
 | Outils de ticketing | GLPI, Jira, Salesforce |
-| Systèmes et réseau | Linux (Ubuntu au quotidien), Windows, modèle OSI, services, permissions, SMB, DHCP |
+| Systèmes et réseau | Linux (Ubuntu au quotidien), Windows, Windows Server, modèle OSI, TCP/IP, services, permissions, SMB, DHCP |
 | Scripts et développement | Python, Bash, SQL, HTML/CSS |
 | Homelab | VirtualBox, Docker |
 
