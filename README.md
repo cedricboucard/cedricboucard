@@ -11,13 +11,17 @@ Ma méthode : reproduire le problème, trouver la cause, proposer une solution e
 
 ## 💼 Expérience
 
-**Chargé d'assistance applicative — Berger-Levrault** · 2 ans
+**Chargé d'assistance applicative — Berger-Levrault** · décembre 2023 à novembre 2025 (2 ans)
 
 Support utilisateurs N1/N2 sur des logiciels métier : diagnostic, qualification et suivi des incidents, prise en main à distance, escalade vers les équipes techniques.
 
 `Salesforce` `GLPI` `Jira` `Prise en main à distance`
 
-**Formation** — BTS SNIR (Systèmes Numériques, option Informatique et Réseaux)
+**Formation Technicien support — Simplon.co Grand Ouest** · septembre à décembre 2023
+
+Formation complète au métier, en préparation à l'embauche (POEI) chez Berger-Levrault. Embauché en décembre 2023.
+
+**Diplôme** — BTS SNIR (Systèmes Numériques, option Informatique et Réseaux)
 
 ---
 
